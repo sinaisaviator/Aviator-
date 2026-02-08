@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Aviator - Registre-se Agora</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #000;
+            color: #fff;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 360px;
+            background: #0a0a0a;
+            border-radius: 16px;
+            padding: 28px 22px 32px;
+            box-shadow: 0 0 30px rgba(255, 196, 0, 0.35);
+            text-align: center;
+        }
+
+        .title {
+            font-size: 36px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: #ffbf00;
+            margin-bottom: 14px;
+        }
+
+        .subtitle {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #cfcfcf;
+            line-height: 1.4;
+            margin-bottom: 26px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            background: #4CAF50;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 12px;
+            padding: 16px 0;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #43a047;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90%;
+            max-width: 360px;
+            background: #111;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            padding: 14px 16px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.6);
+        }
+
+        .toast::before {
+            content: "";
+            width: 6px;
+            height: 100%;
+            background: #ffbf00;
+            border-radius: 6px 0 0 6px;
+            margin-right: 12px;
+        }
+
+        .toast-text {
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .toast-text strong {
+            color: #4CAF50;
+        }
+
+        .toast-highlight {
+            color: #ffbf00;
+            font-weight: 700;
+            margin-left: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="title">AVIATOR</div>
+        <div class="subtitle">REGISTRE-SE AGORA</div>
+        <div class="description">
+            Acesse a plataforma oficial e faça o seu registro de forma rápida e segura.
+        </div>
+
+        <a href="https://tinyurl.com/3s4t2vuj" class="btn">
+            REGISTRE-SE AGORA
+        </a>
+    </div>
+
+    <div class="toast">
+        <div class="toast-text">
+            <strong>Ricardo Gomes</strong> acabou de se registrar e recebeu
+            <span class="toast-highlight">25 Voos Grátis</span>
+        </div>
+    </div>
+
+</body>
+</html>
